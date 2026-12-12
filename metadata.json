@@ -1,0 +1,6 @@
+{
+  "name": "OmniMind AI Studio",
+  "description": "Global bilingual (Arabic RTL & English LTR) multi-modal AI studio powered by Gemini, Firebase Auth & Firestore, and secure billing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
